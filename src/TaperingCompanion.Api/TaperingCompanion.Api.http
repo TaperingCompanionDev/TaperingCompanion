@@ -1,0 +1,6 @@
+@TaperingCompanion.Api_HostAddress = http://localhost:5042
+
+GET {{TaperingCompanion.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

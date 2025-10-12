@@ -1,0 +1,64 @@
+# JetBrains Rider (IDE)
+.idea/
+*.sln.iml
+
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+
+# Paket dependency manager
+.paket/
+paket-files/
+
+# Visual Studio for Mac
+*.userprefs
+
+# DotCover
+.idea/.idea.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Rider
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/usage.statistics.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/dataSources.local.xml
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/dbnavigator.xml
+.idea/**/sonarlint/
+.idea/**/httpRequests
+cmake-build-*/
+out/
+
+# OS junk files
+.DS_Store
+Thumbs.db
