@@ -1,0 +1,31 @@
+services:  
+  db:
+    image: postgres:16-alpine
+    container_name: taperingcompanion_db
+    restart: always
+    environment:
+      - POSTGRES_USER=${DB_USER}
+      - POSTGRES_PASSWORD=${DB_PASSWORD}
+      - POSTGRES_DB=${DB_NAME}
+    ports:      
+      - "5433:5432"
+    volumes:      
+      - postgres_data:/var/lib/postgresql/data
+  
+  api:
+    container_name: taperingcompanion_api
+    build:
+      context: .
+      dockerfile: src/TaperingCompanion.Api/Dockerfile
+    restart: always
+    ports:      
+      - "8080:8080"
+    depends_on:
+      - db
+    environment:      
+      - ConnectionStrings__DefaultConnection=${DB_CONNECTION_STRING}
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+
+volumes:
+  postgres_data:
