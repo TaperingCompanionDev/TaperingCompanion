@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace TaperingCompanion.Infrastructure.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreateAndSeedAdmin : Migration
+    public partial class InitialCreate : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -25,11 +25,6 @@ namespace TaperingCompanion.Infrastructure.Migrations
                 {
                     table.PrimaryKey("PK_Users", x => x.Id);
                 });
-
-            migrationBuilder.InsertData(
-                table: "Users",
-                columns: new[] { "Id", "CreatedAt", "PasswordHash", "Role", "Username" },
-                values: new object[] { new Guid("b28ba74c-dd34-41ad-82d1-8a7f251a58b5"), new DateTime(2025, 10, 15, 7, 38, 31, 882, DateTimeKind.Utc).AddTicks(6021), "AQAAAAIAAYagAAAAEHzZ0BKpbEKujHwPFd9aBfXNeUkuiIUdFetLLqzVBR/siO84dJzKDj6psVW6gaZ4OQ==", "Admin", "admin" });
         }
 
         /// <inheritdoc />

@@ -12,8 +12,8 @@ using TaperingCompanion.Infrastructure.Data;
 namespace TaperingCompanion.Infrastructure.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20251015073832_InitialCreateAndSeedAdmin")]
-    partial class InitialCreateAndSeedAdmin
+    [Migration("20251017074128_InitialCreate")]
+    partial class InitialCreate
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -49,16 +49,6 @@ namespace TaperingCompanion.Infrastructure.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Users");
-
-                    b.HasData(
-                        new
-                        {
-                            Id = new Guid("b28ba74c-dd34-41ad-82d1-8a7f251a58b5"),
-                            CreatedAt = new DateTime(2025, 10, 15, 7, 38, 31, 882, DateTimeKind.Utc).AddTicks(6021),
-                            PasswordHash = "AQAAAAIAAYagAAAAEHzZ0BKpbEKujHwPFd9aBfXNeUkuiIUdFetLLqzVBR/siO84dJzKDj6psVW6gaZ4OQ==",
-                            Role = "Admin",
-                            Username = "admin"
-                        });
                 });
 #pragma warning restore 612, 618
         }
